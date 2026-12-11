@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 
-const size = 64;
+const size = 256;
 const raw = Buffer.alloc(size * (1 + size * 4));
 
 for (let y = 0; y < size; y++) {
@@ -73,8 +73,8 @@ header.writeUInt16LE(1, 2);
 header.writeUInt16LE(1, 4);
 
 const dir = Buffer.alloc(16);
-dir[0] = size;
-dir[1] = size;
+dir[0] = 0; // 0 represents 256px in ICO directory
+dir[1] = 0;
 dir[2] = 0;
 dir[3] = 0;
 dir.writeUInt16LE(1, 4);
