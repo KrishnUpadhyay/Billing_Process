@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Noto Sans Gujarati', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Print optimization for A4, A5, 58mm, 80mm thermal */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .paper-58mm {
+    width: 58mm !important;
+    font-size: 10px !important;
+  }
+
+  .paper-80mm {
+    width: 80mm !important;
+    font-size: 11px !important;
+  }
+
+  .paper-A5 {
+    width: 148mm !important;
+  }
+
+  .paper-A4 {
+    width: 210mm !important;
+  }
+}

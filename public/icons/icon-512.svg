@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#800020"/>
+  <rect x="36" y="36" width="440" height="440" rx="70" fill="none" stroke="#FFF8ED" stroke-width="12" opacity="0.85"/>
+  <text x="256" y="295" text-anchor="middle" font-family="Noto Sans Gujarati, sans-serif" font-size="180" font-weight="700" fill="#FFF8ED">માઁ</text>
+  <text x="256" y="405" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#FADDB5" letter-spacing="4">MELDI BILL</text>
+</svg>
