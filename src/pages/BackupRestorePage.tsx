@@ -96,7 +96,7 @@ export function BackupRestorePage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `maa-meldi-backup-${getISTDateKey()}.json`;
+    a.download = `maa-majic-backup-${getISTDateKey()}.json`;
     a.click();
     URL.revokeObjectURL(url);
     addToast('success', 'JSON backup exported');

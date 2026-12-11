@@ -18,7 +18,7 @@ function createWindow() {
     height: 860,
     minWidth: 960,
     minHeight: 640,
-    title: 'માઁ મેલડી ગૃહ ઉદ્યોગ | Maa Meldi Billing',
+    title: 'માઁ મેજીક ગૃહ ઉદ્યોગ | Maa Majic Billing',
     icon: path.resolve(__dirname, '../build/icon.ico'),
     autoHideMenuBar: true,
     webPreferences: {

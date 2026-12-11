@@ -1,7 +1,7 @@
 {
   "app": {
-    "nameGu": "માઁ મેલડી ગૃહ ઉદ્યોગ",
-    "nameEn": "Maa Meldi Gruh Udyog",
+    "nameGu": "માઁ મેજીક ગૃહ ઉદ્યોગ",
+    "nameEn": "Maa Majic Gruh Udyog",
     "tagline": "Papad & Snacks — Wholesale & Retail"
   },
   "nav": {
@@ -30,7 +30,7 @@
     "pendingWarning": "{{count}} offline transaction(s) pending cloud backup."
   },
   "onboarding": {
-    "welcome": "Welcome to Maa Meldi Gruh Udyog",
+    "welcome": "Welcome to Maa Majic Gruh Udyog",
     "chooseLanguage": "Select your preferred language",
     "gujarati": "ગુજરાતી (Gujarati)",
     "english": "English",
@@ -146,7 +146,7 @@
     "paymentMethod": "Payment Method",
     "terms": "Terms & Conditions",
     "receiverSign": "Receiver's Signature",
-    "authorisedSign": "For Maa Meldi Gruh Udyog",
+    "authorisedSign": "For Maa Majic Gruh Udyog",
     "cancelledWatermark": "CANCELLED",
     "print": "Print",
     "downloadPdf": "Download PDF",

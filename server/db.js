@@ -6,7 +6,7 @@ import path from 'node:path';
 
 export function getAppBaseDir() {
   const localAppData = process.env.LOCALAPPDATA || path.join(os.homedir(), 'AppData', 'Local');
-  return process.env.MAAMELDI_BASE_DIR || path.join(localAppData, 'MaaMeldiBilling');
+  return process.env.MAAMAJIC_BASE_DIR || path.join(localAppData, 'MAAMAJICBilling');
 }
 
 export function getDbPath() {
@@ -45,8 +45,8 @@ function initSchema(db) {
 
     CREATE TABLE IF NOT EXISTS businesses (
       id TEXT PRIMARY KEY,
-      name_gu TEXT NOT NULL DEFAULT 'માઁ મેલડી ગૃહ ઉદ્યોગ',
-      name_en TEXT NOT NULL DEFAULT 'Maa Meldi Gruh Udyog',
+      name_gu TEXT NOT NULL DEFAULT 'માઁ મેજીક ગૃહ ઉદ્યોગ',
+      name_en TEXT NOT NULL DEFAULT 'Maa Majic Gruh Udyog',
       category TEXT NOT NULL DEFAULT 'Papad & Snacks, Wholesale and Retail',
       logo_url TEXT,
       created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now')),

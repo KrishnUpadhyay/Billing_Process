@@ -61,7 +61,7 @@ export function BusinessSettingsPage() {
       const picked = await window.electronAPI.selectBackupFolder();
       if (picked) setBackupDir(picked);
     } else {
-      addToast('info', 'Enter a folder path on this PC (e.g., D:\\Backups\\MaaMeldi) or use the Windows desktop app folder picker.');
+      addToast('info', 'Enter a folder path on this PC (e.g., D:\\Backups\\MAAMAJIC) or use the Windows desktop app folder picker.');
     }
   };
 

@@ -34,7 +34,7 @@ export async function createVerifiedBackup(db, businessId, customDir, exportType
   fs.mkdirSync(targetDir, { recursive: true });
 
   const stamp = getISTTimestampForFile();
-  const fileName = `maa-meldi-backup-${stamp}.db`;
+  const fileName = `maa-majic-backup-${stamp}.db`;
   const destPath = path.join(targetDir, fileName);
 
   await db.backup(destPath);

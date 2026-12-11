@@ -13,7 +13,7 @@ import type {
   SyncQueueItem
 } from '@/types/database';
 
-const DB_NAME = 'maa_meldi_billing_db';
+const DB_NAME = 'maa_majic_billing_db';
 const DB_VERSION = 1;
 
 interface AppDB {

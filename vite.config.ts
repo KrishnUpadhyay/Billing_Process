@@ -10,9 +10,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/icon-192.svg', 'icons/icon-512.svg'],
       manifest: {
-        name: 'માઁ મેલડી ગૃહ ઉદ્યોગ | Maa Meldi Gruh Udyog',
-        short_name: 'Meldi Billing',
-        description: 'Local Bilingual Billing & Inventory Management for Maa Meldi Gruh Udyog',
+        name: 'માઁ મેજીક ગૃહ ઉદ્યોગ | Maa Majic Gruh Udyog',
+        short_name: 'Majic Billing',
+        description: 'Local Bilingual Billing & Inventory Management for Maa Majic Gruh Udyog',
         theme_color: '#800020',
         background_color: '#FFF8ED',
         display: 'standalone',

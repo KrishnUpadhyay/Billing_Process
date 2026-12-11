@@ -1,7 +1,7 @@
 {
   "app": {
-    "nameGu": "માઁ મેલડી ગૃહ ઉદ્યોગ",
-    "nameEn": "Maa Meldi Gruh Udyog",
+    "nameGu": "માઁ મેજીક ગૃહ ઉદ્યોગ",
+    "nameEn": "Maa Majic Gruh Udyog",
     "tagline": "પાપડ અને નાસ્તા — હોલસેલ અને રિટેલ"
   },
   "nav": {
@@ -30,7 +30,7 @@
     "pendingWarning": "{{count}} ઓફલાઇન વ્યવહાર ક્લાઉડ બેકઅપ માટે બાકી છે."
   },
   "onboarding": {
-    "welcome": "માઁ મેલડી ગૃહ ઉદ્યોગમાં આપનું સ્વાગત છે",
+    "welcome": "માઁ મેજીક ગૃહ ઉદ્યોગમાં આપનું સ્વાગત છે",
     "chooseLanguage": "તમારી પસંદગીની ભાષા પસંદ કરો",
     "gujarati": "ગુજરાતી",
     "english": "English",
@@ -146,7 +146,7 @@
     "paymentMethod": "ચુકવણીની રીત",
     "terms": "નિયમો અને શરતો",
     "receiverSign": "લેનારની સહી",
-    "authorisedSign": "માઁ મેલડી ગૃહ ઉદ્યોગ વતી",
+    "authorisedSign": "માઁ મેજીક ગૃહ ઉદ્યોગ વતી",
     "cancelledWatermark": "રદ કરેલ",
     "print": "પ્રિન્ટ કરો",
     "downloadPdf": "PDF ડાઉનલોડ",

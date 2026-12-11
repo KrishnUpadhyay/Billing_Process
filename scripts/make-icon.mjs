@@ -1,4 +1,4 @@
-// Generates a valid 64x64 Windows .ico (PNG-in-ICO) for Maa Meldi Billing
+// Generates a valid 64x64 Windows .ico (PNG-in-ICO) for Maa Majic Billing
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';

@@ -53,8 +53,8 @@ export function createServer({ dbPath, port = Number(process.env.PORT || 47821) 
     const userCount = db.prepare('SELECT COUNT(*) as c FROM users').get().c;
     res.json({
       initialized: Boolean(biz && userCount > 0),
-      businessNameGu: biz?.name_gu || 'માઁ મેલડી ગૃહ ઉદ્યોગ',
-      businessNameEn: biz?.name_en || 'Maa Meldi Gruh Udyog',
+      businessNameGu: biz?.name_gu || 'માઁ મેજીક ગૃહ ઉદ્યોગ',
+      businessNameEn: biz?.name_en || 'Maa Majic Gruh Udyog',
       port
     });
   });
@@ -70,8 +70,8 @@ export function createServer({ dbPath, port = Number(process.env.PORT || 47821) 
       username = 'admin',
       password,
       ownerName = 'Owner',
-      nameGu = 'માઁ મેલડી ગૃહ ઉદ્યોગ',
-      nameEn = 'Maa Meldi Gruh Udyog',
+      nameGu = 'માઁ મેજીક ગૃહ ઉદ્યોગ',
+      nameEn = 'Maa Majic Gruh Udyog',
       address = '',
       mobile1 = '',
       mobile2 = '',
@@ -653,7 +653,7 @@ export function createServer({ dbPath, port = Number(process.env.PORT || 47821) 
     try {
       const { base64Db } = req.body;
       if (!base64Db) return res.status(400).json({ error: 'Missing backup file data' });
-      const tmpPath = path.join(os.tmpdir(), `meldi-restore-${Date.now()}.db`);
+      const tmpPath = path.join(os.tmpdir(), `majic-restore-${Date.now()}.db`);
       fs.writeFileSync(tmpPath, Buffer.from(base64Db, 'base64'));
       const valid = verifySqliteIntegrity(tmpPath);
       if (!valid) {
@@ -683,7 +683,7 @@ export function createServer({ dbPath, port = Number(process.env.PORT || 47821) 
   const scheduler = startDailyBackupScheduler(db);
 
   const server = app.listen(port, '0.0.0.0', () => {
-    console.log(`Maa Meldi Billing local server running on http://127.0.0.1:${port}`);
+    console.log(`Maa Majic Billing local server running on http://127.0.0.1:${port}`);
     for (const u of getLanUrls(port)) {
       console.log(`LAN Wi-Fi Access: ${u}`);
     }

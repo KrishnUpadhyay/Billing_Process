@@ -52,7 +52,7 @@ export function InvoiceModal({
         method: 'ચુકવણી',
         terms: 'નિયમો અને શરતો',
         receiverSign: 'લેનારની સહી',
-        authSign: `${business?.name_gu || 'માઁ મેલડી ગૃહ ઉદ્યોગ'} વતી`,
+        authSign: `${business?.name_gu || 'માઁ મેજીક ગૃહ ઉદ્યોગ'} વતી`,
         cancelled: 'રદ કરેલ'
       }
     : {
@@ -77,7 +77,7 @@ export function InvoiceModal({
         method: 'Payment Method',
         terms: 'Terms & Conditions',
         receiverSign: "Receiver's Signature",
-        authSign: `For ${business?.name_en || 'Maa Meldi Gruh Udyog'}`,
+        authSign: `For ${business?.name_en || 'Maa Majic Gruh Udyog'}`,
         cancelled: 'CANCELLED'
       };
 

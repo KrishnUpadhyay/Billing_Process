@@ -1,4 +1,4 @@
-const TOKEN_KEY = 'maa_meldi_auth_token';
+const TOKEN_KEY = 'maa_majic_auth_token';
 
 // Session token is kept in sessionStorage (cleared when browser/app closes if desired)
 // or IndexedDB/memory; primary business data is 100% in SQLite.

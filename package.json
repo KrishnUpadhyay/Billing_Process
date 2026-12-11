@@ -1,9 +1,9 @@
 {
-  "name": "maa-meldi-gruh-udyog-billing",
+  "name": "maa-majic-gruh-udyog-billing",
   "private": true,
   "version": "1.0.0",
-  "description": "Maa Meldi Gruh Udyog — Bilingual Billing & Inventory Management",
-  "author": "Maa Meldi Gruh Udyog",
+  "description": "Maa Majic Gruh Udyog — Bilingual Billing & Inventory Management",
+  "author": "Maa Majic Gruh Udyog",
   "main": "electron/main.cjs",
   "type": "module",
   "scripts": {
@@ -57,8 +57,8 @@
     "wait-on": "^8.0.2"
   },
   "build": {
-    "appId": "com.maameldigruhudyog.billing",
-    "productName": "Maa Meldi Billing",
+    "appId": "com.maamajicgruhudyog.billing",
+    "productName": "Maa Majic Billing",
     "npmRebuild": false,
     "directories": {
       "output": "release",
@@ -89,7 +89,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Maa Meldi Billing"
+      "shortcutName": "Maa Majic Billing"
     }
   }
 }

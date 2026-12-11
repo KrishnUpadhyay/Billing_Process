@@ -25,8 +25,8 @@ export function OnboardingFlow() {
   const [busy, setBusy] = useState(false);
 
   // Business Setup state
-  const [nameGu, setNameGu] = useState('માઁ મેલડી ગૃહ ઉદ્યોગ');
-  const [nameEn, setNameEn] = useState('Maa Meldi Gruh Udyog');
+  const [nameGu, setNameGu] = useState('માઁ મેજીક ગૃહ ઉદ્યોગ');
+  const [nameEn, setNameEn] = useState('Maa Majic Gruh Udyog');
   const [address, setAddress] = useState('');
   const [mobile1, setMobile1] = useState('');
   const [mobile2, setMobile2] = useState('');
@@ -45,10 +45,10 @@ export function OnboardingFlow() {
               માઁ
             </div>
             <h1 className="text-2xl font-bold text-maroon-900 dark:text-cream-100">
-              માઁ મેલડી ગૃહ ઉદ્યોગ
+              માઁ મેજીક ગૃહ ઉદ્યોગ
             </h1>
             <p className="mt-1 text-sm font-medium text-maroon-700 dark:text-maroon-300">
-              Maa Meldi Gruh Udyog — Local Billing &amp; Inventory
+              Maa Majic Gruh Udyog — Local Billing &amp; Inventory
             </p>
             <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
               તમારી પસંદગીની ભાષા પસંદ કરો / Select your preferred language
